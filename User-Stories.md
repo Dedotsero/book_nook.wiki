@@ -31,6 +31,10 @@
 # Update Collections
 * As a logged in user, I want to be able to edit my collections
     * I can click a "Edit" button to change the name of my collection
+    * When I click on the "Edit" button:
+        * I want the input field to be populated with the collection's current name for easy editing
+        * I can click a "Save" button to accept the changes I have made
+        * I can click a "Cancel" button to cancel any changes I made
     * I can add books to my different collections to categorize them as I see fit
     * I can remove books from my different collections
 # Delete Collections
@@ -56,6 +60,10 @@
 # Edit Comments
 * As a logged in user, I want to be able to edit my comments on a book
     * I can click a "Edit" button, to make changes to a comment I have made
+    * When I click on the "Edit" button:
+        * I want the text field to be populated with my previous comment for easy editing
+        * I can click a "Save" button to accept the changes I have made
+        * I can click a "Cancel" button to cancel any changes I made
 # Delete Comment
 * As a logged in user, I want to be able to delete a comment I have made on a book
     * I can click a "Delete" button, to remove my comment I have made
