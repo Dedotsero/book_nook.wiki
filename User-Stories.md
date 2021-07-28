@@ -9,7 +9,7 @@
 # Log in
 * As a registered and authorized user, I want to be able to log in to the website via a log in form
 * When I'm on the login page:
-    * I would like to be able to input my username and password into a user friendly form.
+    * I would like to be able to input my username and password into a form.
     * I would like the website to log me in upon filling out the log in form successfully and redirect me to my home page so I can begin using the app
 * If I enter invalid data into the log in form:
     * I would like the website to inform me of the errors I made to properly correct them
@@ -36,7 +36,28 @@
 # Delete Collections
 * As a logged in user, I want to be able to delete a collection I have made
     * I can click a "Delete Collection" button, to delete a collection
-
-
+# Books
+# Add a Book
+* As a logged in user, I want to be able to add a new book to my library
+    * I can click a "Add Book" button, to direct me to a form to add a book
+    * When I'm on the "Add Book" page:
+        * I would like to be able to input the ISBN of my book
+        * I would like to be able to identify if my ISBN is 10 or 13 numbers in length, by using a radio button
+# Delete a Book
+* As a logged in user, I want to be able to remove a book from my library
+    * I can click a "Remove Book" button, to remove a book
+# Comments
+# Create Comment
+* As a logged in user, I want to be able to add a comment to a book in my library
+    * I would like to be able to input my comment into a input field for a specific book
+# View Comments
+* As a logged in user, I want to be able to see comments for books in my library
+    * I would like to be able to see any comments other users have made on books I have in my library
+# Edit Comments
+* As a logged in user, I want to be able to edit my comments on a book
+    * I can click a "Edit" button, to make changes to a comment I have made
+# Delete Comment
+* As a logged in user, I want to be able to delete a comment I have made on a book
+    * I can click a "Delete" button, to remove my comment I have made
 
 
