@@ -1,1 +1,1 @@
-! [Database Schema](https://ibb.co/bzzFPRm)
+![Database Schema]()
