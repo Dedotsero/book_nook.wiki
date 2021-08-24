@@ -1,1 +1,1 @@
-![Database Schema](DB_Schema.jpg)
+![](https://github.com/Dedotsero/book_nook/blob/main/DB_Schema.jpg)
