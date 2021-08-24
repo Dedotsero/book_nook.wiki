@@ -1,4 +1,4 @@
-![](https://github.com/Dedotsero/book_nook/blob/main/DB_Schema.jpg)
+![](https://github.com/Dedotsero/book_nook/blob/main/images/DB_Schema.jpg)
 
 # Users
 * GET /api/users
